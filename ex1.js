@@ -1,7 +1,7 @@
 let a=10;
-let b=20;
-const c=30;
-console.log(a);
-console.log(b);
-c=b;
-console.log(c);
+ a=20;
+ const b=30;
+ b=a++;
+ console.log(b);
+
+ console.log(a);
